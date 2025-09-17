@@ -2,36 +2,53 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+  <!-- Makes the page responsive across devices -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  
   <title>Dynamic Kanban Board</title>
+  
+  <!-- Link to external CSS for styling -->
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <!-- Main heading -->
   <h1>Kanban Board</h1>
 
-  <!-- Task Form -->
+  <!-- Task Form: lets the user add new tasks -->
   <form id="task-form">
+    <!-- Input for task title (required field) -->
     <input type="text" id="task-title" placeholder="Task title" required />
+    <!-- Input for task description (required field) -->
     <input type="text" id="task-desc" placeholder="Task description" required />
+    <!-- Button to add the task -->
     <button type="submit">Add Task</button>
   </form>
 
-  <!-- Board -->
+  <!-- Board section that contains all three columns -->
   <div id="board">
+    <!--  To Do -->
     <div class="column" data-status="todo">
       <h2>To Do</h2>
+      <!-- This container will hold all "To Do" tasks -->
       <div class="task-container" id="todo"></div>
     </div>
+
+    <!--In Progress -->
     <div class="column" data-status="in-progress">
       <h2>In Progress</h2>
+      <!-- This container will hold all "In Progress" tasks -->
       <div class="task-container" id="in-progress"></div>
     </div>
+
+    <!-- Done -->
     <div class="column" data-status="done">
       <h2>Done</h2>
+      <!-- This container will hold all "Done" tasks -->
       <div class="task-container" id="done"></div>
     </div>
   </div>
 
+  <!-- Main JavaScript entry point -->
   <script type="module" src="./js/main.js"></script>
 </body>
 </html>
