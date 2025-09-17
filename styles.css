@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+    margin: 0;
+    padding: 20px;
+  }
+  
+  h1 {
+    text-align: center;
+  }
+  
+  form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    justify-content: center;
+  }
+  
+  #board {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+  }
+  
+  .column {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    width: 300px;
+    padding: 10px;
+  }
+  
+  .task-container {
+    min-height: 200px;
+    padding: 5px;
+    border: 2px dashed transparent;
+  }
+  
+  .task {
+    background: #e3f2fd;
+    border: 1px solid #90caf9;
+    border-radius: 4px;
+    padding: 10px;
+    margin-bottom: 10px;
+    cursor: grab;
+  }
+  
+  .task.dragging {
+    opacity: 0.5;
+  }
+  
+  .task-container.drag-over {
+    border: 2px dashed #2196f3;
+  }
+  
